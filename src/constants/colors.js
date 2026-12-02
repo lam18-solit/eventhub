@@ -1,0 +1,18 @@
+export default {
+  primary: '#5669FF',
+  primaryDark: '#4A56E2',
+  secondary: '#FF5648',
+  yellow: '#F59E0B',
+  green: '#29D697',
+  cyan: '#46CDFB',
+  purple: '#7B61FF',
+  dark: '#120D26',
+  darkGrey: '#3C3E56',
+  grey: '#747688',
+  lightGrey: '#E4DFDF',
+  inputBg: '#F6F6F6',
+  white: '#FFFFFF',
+  black: '#000000',
+  gradientStart: '#5669FF',
+  gradientEnd: '#8B9DFF',
+};
